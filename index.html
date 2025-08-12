@@ -3,84 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Presente de Aniversário!</title>
+    <title>Surpresa!</title>
     <style>
-        body {
+        html, body {
             margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #4facfe, #00f2fe);
-            color: #fff;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        body {
             display: flex;
-            flex-direction: column;
-            align-items: center;
             justify-content: center;
-            min-height: 100vh;
-            padding: 20px;
-            text-align: center;
+            align-items: center;
+            background: #000;
         }
 
-        .card {
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(8px);
-            border-radius: 20px;
-            padding: 25px;
-            max-width: 400px;
+        img {
             width: 100%;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-            animation: fadeIn 1.2s ease-out;
-        }
-
-        h1 {
-            font-size: 2em;
-            margin-bottom: 10px;
-            color: #fff200;
-            text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
-        }
-
-        p {
-            font-size: 1.2em;
-            line-height: 1.5;
-        }
-
-        .emoji {
-            font-size: 2.5em;
-            margin: 15px 0;
-        }
-
-        .pix-box {
-            margin-top: 20px;
-            background: #fff;
-            color: #333;
-            padding: 15px;
-            border-radius: 10px;
-            font-size: 1.4em;
-            font-weight: bold;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @media (min-width: 768px) {
-            h1 { font-size: 2.5em; }
-            p { font-size: 1.3em; }
+            height: 100%;
+            object-fit: cover;
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <div class="emoji">🎉💸🎂</div>
-        <h1>Parabéns, Leonardo!</h1>
-        <p>
-            Além de todo nosso carinho e reconhecimento,  
-            hoje você ganhou um presente especial!
-        </p>
-        <div class="pix-box">💰 Você ganhou um PIX!</div>
-        <p style="margin-top: 15px; font-size: 1em;">Verifique sua conta bancária 😉</p>
-        <div class="emoji">🥳🎁🍰</div>
-    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT-8dufiHNF_aV1xLH1fAnBjDTv_LwbiFlLQ&s" alt="Surpresa">
 
     <!-- Confete -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
@@ -93,7 +40,7 @@
             });
         }
 
-        // Dispara confete ao carregar e a cada 2 segundos
+        // Dispara confete ao carregar e repete
         launchConfetti();
         setInterval(launchConfetti, 2000);
     </script>
